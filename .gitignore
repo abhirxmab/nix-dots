@@ -1,0 +1,16 @@
+# NixOS / Nix
+result
+result-*
+.direnv
+vendor/
+*.swp
+*~
+
+# Editor
+.idea/
+.vscode/
+*.code-workspace
+
+# OS
+.DS_Store
+Thumbs.db
